@@ -1432,6 +1432,47 @@ Bug fixes:
 
 ----------------------------------
 
+Spells by Tutor, Event, and Soul Exchanged (misaligned events and souls marked with *):
+
+|Spell			|Tutor			|Event					|Soul			|
+-----------------------------------------------------------------------------------------------------------------
+|Soul Arrow		|Freke/Apprentice	|Start					|None			|
+|Flame Toss		|Freke/Apprentice	|Start					|None			|
+|Soul Spear		|Yuria			|Defeat Astraea				|Tower Knight		|*
+|Greater Lancet		|Freke/Apprentice	|Start					|Phalanx		|*
+|Curse Weapon		|Yuria			|Defeat Penetrator			|Penetrator		|
+|Soul Thirst		|Yuria			|Defeat Old Monk			|Old Monk		|
+|Torpefy		|Freke			|Defeat Leechmonger			|Leechmonger		|
+|Will-o-wisp		|Freke/Apprentice	|Start					|Soul of a Tardigrade	|
+|Fireball		|Freke			|Defeat Dragon God			|Dragon God		|
+|Ignite			|Yuria			|Defeat Dragon God			|Dragon God		|
+|Soul Ray		|Freke			|Defeat Fool's Idol			|Fool's Idol		|
+|Homing Soul Arrow	|Freke			|Defeat Old Monk			|Maneaters		|*
+|Cloak			|Freke/Apprentice	|Start					|None			|
+|Rock Throw		|Freke/Apprentice	|Start					|Soul of a Miner	|
+|Light Weapon		|Freke			|Defeat Penetrator			|Penetrator		|
+|Water Veil		|Freke/Apprentice	|Start					|None			|
+|Wind Slice		|Freke			|Defeat Astraea				|Allant			|*
+|Firespray		|Freke			|Defeat Armored Spider			|Armored Spider		|
+|Soulsucker		|Yuria			|Good Ending				|Maiden in Black	|
+|Sludge Toss		|Freke			|Defeat Dirty Colossus			|Dirty Colossus		|
+|Warding		|Freke			|Defeat Tower Knight			|Tower Knight		|
+|Firestorm		|Yuria			|Defeat Dragon God			|Dragon God		|
+|God's Wrath		|Urbain			|Defeat Dragon God			|Dragon God		|
+|Anti-Magic Barrier	|Urbain			|Defeat Storm King			|Storm King		|
+|Recovery		|Urbain			|Pick up 3/10 vanilla Colorless souls	|Astraea		|*
+|Second Chance		|Urbain			|Defeat Old Hero			|Old Hero		|
+|Blessed Weapon		|Urbain			|Defeat Adjudicator			|Adjudicator		|
+|Cloud of Flies		|Urbain			|Defeat Astraea				|Dirty Colossus		|*
+|Regeneration		|Urbain			|Defeat Leechmonger			|Leechmonger		|
+|Emit Force		|Disciple of God/Urbain	|Start					|Brain of a Mindflayer	|
+|Evacuate		|Disciple of God/Urbain	|Start					|None			|
+|Penitent Nails		|Urbain			|Defeat Old Monk			|Old Monk		|
+|Heal			|Disciple of God/Urbain	|Start					|None			|
+|Flame Weapon		|Disciple of God/Urbain	|Start					|None			|
+-----------------------------------------------------------------------------------------------------------------
+
+
 
 Ideas for later:
 
